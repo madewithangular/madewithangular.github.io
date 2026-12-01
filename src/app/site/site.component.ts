@@ -1,18 +1,24 @@
 import { Component, Input } from '@angular/core';
-
+import { RouterLink } from '@angular/router';
+import { angularLabel } from '../sites';
 
 @Component({
   selector: 'app-site',
-  imports: [],
+  imports: [RouterLink],
   templateUrl: './site.component.html',
   styleUrl: './site.component.css'
 })
 export class SiteComponent {
-  @Input() site!: { 
-    name: string; 
+  @Input() site!: {
+    name: string;
+    slug?: string;
     category: string;
     url: string;
     image: string;
     version: string;
   };
+
+  get label(): string {
+    return angularLabel(this.site.version);
+  }
 }

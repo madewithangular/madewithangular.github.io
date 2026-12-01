@@ -1,0 +1,54 @@
+<div class="bg-white">
+  <app-header></app-header>
+
+  <main class="mx-auto max-w-3xl px-6 py-12 lg:px-8 mb-20">
+    <nav class="text-sm text-gray-500 mb-8" aria-label="Breadcrumb">
+      <a routerLink="/sites" class="hover:text-gray-900">Websites built with Angular</a>
+      @if (site) {
+        <span class="mx-2">/</span><span class="text-gray-700">{{ site.name }}</span>
+      }
+    </nav>
+
+    @if (site) {
+      <h1 class="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">Is {{ site.name }} built with Angular?</h1>
+      <p class="mt-6 text-lg leading-8 text-gray-600">
+        Yes. {{ site.name }} ({{ hostname(site.url) }}) is built with {{ label }}.
+        It was last verified on {{ site.updated_at | date:'longDate':'UTC' }} by Made with Angular's monthly check of the live site.
+      </p>
+
+      <a href="{{ site.url }}?utm_source=madewithangular.com&utm_medium=website" target="_blank" class="mt-8 block">
+        <img src="/assets/img/{{ site.image }}" alt="Screenshot of {{ site.name }}" class="drop-shadow-md aspect-[16/9] w-full rounded-2xl bg-gray-100 object-cover">
+      </a>
+
+      <dl class="mt-8 grid grid-cols-2 gap-x-6 gap-y-4 text-sm sm:grid-cols-4">
+        <div><dt class="text-gray-500">Framework</dt><dd class="mt-1 font-medium text-gray-900">{{ label }}</dd></div>
+        @if (site.category) {
+          <div><dt class="text-gray-500">Category</dt><dd class="mt-1 font-medium text-gray-900">{{ site.category }}</dd></div>
+        }
+        <div><dt class="text-gray-500">Listed since</dt><dd class="mt-1 font-medium text-gray-900">{{ site.created_at | date:'MMM y':'UTC' }}</dd></div>
+        <div><dt class="text-gray-500">Last verified</dt><dd class="mt-1 font-medium text-gray-900">{{ site.updated_at | date:'MMM d, y':'UTC' }}</dd></div>
+      </dl>
+
+      <a href="{{ site.url }}?utm_source=madewithangular.com&utm_medium=website" target="_blank"
+         class="mt-8 inline-block rounded-md bg-gray-900 px-4 py-2 text-sm font-semibold text-white hover:bg-gray-700">
+        Visit {{ hostname(site.url) }}
+      </a>
+
+      @if (related.length) {
+        <h2 class="mt-16 text-lg font-semibold text-gray-900">More {{ site.category }} sites built with Angular</h2>
+        <ul class="mt-4 grid grid-cols-1 gap-2 text-sm sm:grid-cols-2">
+          @for (r of related; track r.slug) {
+            <li><a [routerLink]="['/sites', r.slug]" class="text-gray-600 hover:text-gray-900">{{ r.name }}</a></li>
+          }
+        </ul>
+      }
+
+      <p class="mt-12 text-sm"><a routerLink="/sites" class="text-gray-600 hover:text-gray-900">&larr; All websites built with Angular</a></p>
+    } @else {
+      <h1 class="text-3xl font-bold tracking-tight text-gray-900">Site not found</h1>
+      <p class="mt-6 text-gray-600">This site is no longer listed. <a routerLink="/sites" class="underline">See all websites built with Angular</a>.</p>
+    }
+  </main>
+
+  <app-footer></app-footer>
+</div>

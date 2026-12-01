@@ -1,0 +1,2 @@
+# Netlify: send the bare domain root straight to the list (permanent), instead of the prerendered meta-refresh stub.
+/    /sites    301!

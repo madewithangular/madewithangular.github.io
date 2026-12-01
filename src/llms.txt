@@ -1,0 +1,79 @@
+# Made with Angular
+
+> A curated showcase of real websites and web apps built with the Angular framework. Every listed site is re-checked monthly by an automated browser check that looks for Angular in the live page; sites that stop using Angular are removed. 70 sites, last checked 2026-12-01.
+
+- Full list: https://www.madewithangular.com/sites
+- Submit a site: https://github.com/madewithangular/madewithangular.github.io/discussions/432
+
+## Sites
+
+- [Citibank](https://www.madewithangular.com/sites/citibank): https://www.citi.com/, Finance, Angular v21.2.25, last verified 2026-12-01
+- [PepsiCo Careers](https://www.madewithangular.com/sites/pepsico-careers): https://www.pepsicojobs.com/main/, Food & Drink, Angular v14.1.3, last verified 2026-12-01
+- [ICBC Argentina](https://www.madewithangular.com/sites/icbc-argentina): https://onlinebanking.icbc.com.ar/shell/#/login, Finance, Angular v20.0.0, last verified 2026-12-01
+- [Bank of the City of Buenos Aires](https://www.madewithangular.com/sites/bank-of-the-city-of-buenos-aires): https://www.bancociudad.com.ar/institucional/, Finance, Angular v12.2.17, last verified 2026-12-01
+- [Banco Supervielle](https://www.madewithangular.com/sites/banco-supervielle): https://personas.supervielle.com.ar/obi/usuarios/login, Finance, Angular v19.0.7, last verified 2026-12-01
+- [Naranja X](https://www.madewithangular.com/sites/naranja-x): https://www.naranjax.com/, Finance, Angular v22.1.4, last verified 2026-12-01
+- [Despegar](https://www.madewithangular.com/sites/despegar): https://www.despegar.com.ar, Travel, Angular v17.3.12, last verified 2026-11-01
+- [Epic Games Product Documentation](https://www.madewithangular.com/sites/epic-games-product-documentation): https://dev.epicgames.com/documentation/, Entertainment, Angular v21.2.5, last verified 2026-12-01
+- [NatWest Bank](https://www.madewithangular.com/sites/natwest-bank): https://www.onlinebanking.natwest.com/login, Finance, Angular v21.2.23, last verified 2026-12-01
+- [Bitwarden Vault](https://www.madewithangular.com/sites/bitwarden-vault): https://vault.bitwarden.com/#/login, Utilities, Angular v21.2.17, last verified 2026-12-01
+- [European Bioinformatics Institute (EMBL-EBI)](https://www.madewithangular.com/sites/european-bioinformatics-institute-embl-ebi): https://www.ebi.ac.uk/pdbe-srv/pdbechem/chemicalCompound/show/sti, Medical, Angular v20.2.4, last verified 2026-12-01
+- [Payme](https://www.madewithangular.com/sites/payme): https://payme.uz/, Finance, Angular v21.2.26, last verified 2026-12-01
+- [Google Cloud console](https://www.madewithangular.com/sites/google-cloud-console): http://console.cloud.google.com, Developer Tools, Angular, last verified 2026-11-01
+- [MyBlock - H&R Block](https://www.madewithangular.com/sites/myblock-h-and-r-block): https://taxes.hrblock.com/hrb/index.html?TaxType=TCF, Finance, Angular v21.2.9, last verified 2026-12-01
+- [Crunchbase](https://www.madewithangular.com/sites/crunchbase): https://www.crunchbase.com/, Business, Angular v20.3.16, last verified 2026-11-01
+- [SYCL](https://www.madewithangular.com/sites/sycl): https://sycl.tech/, Developer Tools, Angular v18.2.13, last verified 2026-12-01
+- [Namecheap](https://www.madewithangular.com/sites/namecheap): https://ap.www.namecheap.com/, Utilities, Angular, last verified 2026-11-01
+- [Progressive](https://www.madewithangular.com/sites/progressive): https://account.apps.progressive.com/access/login, Finance, Angular v21.2.24, last verified 2026-12-01
+- [Amtrak](https://www.madewithangular.com/sites/amtrak): https://www.amtrak.com/home.html, Travel, Angular v21.2.20, last verified 2026-12-01
+- [GenePlanet](https://www.madewithangular.com/sites/geneplanet): https://geneplanet.com/eu, Medical, Angular v22.1.0, last verified 2026-12-01
+- [Otter.ai](https://www.madewithangular.com/sites/otter-ai): https://otter.ai/signin, Productivity, Angular v16.1.3, last verified 2026-11-01
+- [Battle.net](https://www.madewithangular.com/sites/battle-net): https://us.shop.battle.net/en-us, Entertainment, Angular v17.3.12, last verified 2026-11-01
+- [UPS Tracking](https://www.madewithangular.com/sites/ups-tracking): https://www.ups.com/track, Business, Angular v18.2.13, last verified 2026-12-01
+- [Lincoln Financial](https://www.madewithangular.com/sites/lincoln-financial): https://www.lincolnfinancial.com/public/individuals, Finance, Angular v15.2.10, last verified 2026-12-01
+- [Franklin Templeton](https://www.madewithangular.com/sites/franklin-templeton): https://www.franklintempleton.com/, Finance, Angular v19.2.15, last verified 2026-12-01
+- [Avantor](https://www.madewithangular.com/sites/avantor): https://www.vwr.com/, Medical, Angular v21.2.17, last verified 2026-12-01
+- [AutoNation](https://www.madewithangular.com/sites/autonation): https://www.autonation.com, Shopping, Angular v19.2.25, last verified 2026-12-01
+- [Ameren](https://www.madewithangular.com/sites/ameren): https://www.ameren.com, Utilities, Angular v22.2.0, last verified 2026-12-01
+- [ClickUp](https://www.madewithangular.com/sites/clickup): https://app.clickup.com/login, Productivity, Angular v22.2.1, last verified 2026-12-01
+- [Gemini](https://www.madewithangular.com/sites/gemini): https://gemini.google.com/app, By Google, Angular, last verified 2026-12-01
+- [Delta Air Lines](https://www.madewithangular.com/sites/delta-air-lines): https://www.delta.com/, Travel, Angular v18.2.9, last verified 2026-12-01
+- [Vanity Fair Archive](https://www.madewithangular.com/sites/vanity-fair-archive): https://archive.vanityfair.com/, Entertainment, Angular, last verified 2026-12-01
+- [Deutsche Bank Developer Portal](https://www.madewithangular.com/sites/deutsche-bank-developer-portal): https://developer.db.com/, Finance, Angular v19.2.18, last verified 2026-12-01
+- [VMware Clarity Design System](https://www.madewithangular.com/sites/vmware-clarity-design-system): https://clarity.design/, Developer Tools, Angular v21.2.25, last verified 2026-12-01
+- [Google Summer of Code](https://www.madewithangular.com/sites/google-summer-of-code): https://summerofcode.withgoogle.com/, By Google, Angular v16.2.12, last verified 2026-12-01
+- [Safeway Shop](https://www.madewithangular.com/sites/safeway-shop): https://www.safeway.com/, Shopping, Angular v18.2.12, last verified 2026-12-01
+- [Blender Video](https://www.madewithangular.com/sites/blender-video): https://video.blender.org/videos/local, Photo & Video, Angular v21.2.4, last verified 2026-12-01
+- [United Jetstream](https://www.madewithangular.com/sites/united-jetstream): https://jetstream.united.com/#/public-landing, Travel, AngularJS v1.5.7, last verified 2026-12-01
+- [Adobe Fonts](https://www.madewithangular.com/sites/adobe-fonts): https://fonts.adobe.com/, Developer Tools, AngularJS v1.4.14, last verified 2026-12-01
+- [APA Dictionary of Psychology](https://www.madewithangular.com/sites/apa-dictionary-of-psychology): https://dictionary.apa.org/, Medical, Angular v22.2.1, last verified 2026-12-01
+- [World Wildlife Fund Climate Crowd](https://www.madewithangular.com/sites/world-wildlife-fund-climate-crowd): https://wwfclimatecrowd.org/, Education, Angular, last verified 2026-12-01
+- [Pearson Qualifications](https://www.madewithangular.com/sites/pearson-qualifications): https://qualifications.pearson.com/en/home.html, Education, AngularJS v1.8.3, last verified 2026-12-01
+- [Remember The Milk](https://www.madewithangular.com/sites/remember-the-milk): https://www.rememberthemilk.com/, Productivity, AngularJS v1.6.9, last verified 2026-11-01
+- [Citibank Customer Service](https://www.madewithangular.com/sites/citibank-customer-service): https://online.citi.com/US/ag/contactus, Finance, Angular v21.2.25, last verified 2026-12-01
+- [US Department of Homeland Security Trusted Traveler Program](https://www.madewithangular.com/sites/us-department-of-homeland-security-trusted-traveler-program): https://ttp.cbp.dhs.gov/, Travel, Angular v21.2.7, last verified 2026-12-01
+- [Sears](https://www.madewithangular.com/sites/sears): https://www.sears.com/, Shopping, Angular v13.0.3, last verified 2026-12-01
+- [Avery](https://www.madewithangular.com/sites/avery): https://www.avery.com/, Business, Angular v13.3.11, last verified 2026-12-01
+- [New Hampshire Dept of Health and Human Services](https://www.madewithangular.com/sites/new-hampshire-dept-of-health-and-human-services): https://nheasy.nh.gov/, Medical, AngularJS v1.5.3, last verified 2026-12-01
+- [Capital One](https://www.madewithangular.com/sites/capital-one): https://www.capitalone.com/, Finance, Angular v21.2.25, last verified 2026-12-01
+- [GoArmy Edge](https://www.madewithangular.com/sites/goarmy-edge): https://www.goarmyedge.com/, Education, Angular v18.2.13, last verified 2026-12-01
+- [Universal Orlando Resort](https://www.madewithangular.com/sites/universal-orlando-resort): https://www.universalorlando.com/web/en/us, Travel, Angular v19.1.8, last verified 2026-12-01
+- [Freelancer](https://www.madewithangular.com/sites/freelancer): https://www.freelancer.com/, Business, Angular v20.3.30, last verified 2026-12-01
+- [Republic Services](https://www.madewithangular.com/sites/republic-services): https://www.republicservices.com/, Utilities, Angular v17.3.9, last verified 2026-12-01
+- [BMW USA](https://www.madewithangular.com/sites/bmw-usa): https://www.bmwusa.com/, Lifestyle, Angular, last verified 2026-12-01
+- [HP Customer Support](https://www.madewithangular.com/sites/hp-customer-support): https://support.hp.com/us-en?openCLC=true, Utilities, Angular v22.2.6, last verified 2026-12-01
+- [Google Fonts](https://www.madewithangular.com/sites/google-fonts): https://fonts.google.com/, By Google, Angular, last verified 2026-12-01
+- [Carnival Cruise Line](https://www.madewithangular.com/sites/carnival-cruise-line): https://www.carnival.com/, Travel, AngularJS v1.5.5, last verified 2026-12-01
+- [Aer Lingus](https://www.madewithangular.com/sites/aer-lingus): https://www.aerlingus.com/html/en-IE/home.html, Travel, Angular, last verified 2026-11-01
+- [Lands' End](https://www.madewithangular.com/sites/lands-end): https://www.landsend.com/, Shopping, Angular v21.2.17, last verified 2026-12-01
+- [Chrome Music Lab](https://www.madewithangular.com/sites/chrome-music-lab): https://musiclab.chromeexperiments.com/Experiments, By Google, AngularJS v1.3.14, last verified 2026-12-01
+- [Virgin Mobile Canada](https://www.madewithangular.com/sites/virgin-mobile-canada): https://www.virginplus.ca/en/home/index.html, Utilities, AngularJS v1.8.2, last verified 2026-12-01
+- [Seamless](https://www.madewithangular.com/sites/seamless): https://www.seamless.com/, Food & Drink, Angular v1999.12.31, last verified 2026-12-01
+- [Grubhub](https://www.madewithangular.com/sites/grubhub): https://www.grubhub.com/, Food & Drink, Angular v1999.12.31, last verified 2026-12-01
+- [Telcel](https://www.madewithangular.com/sites/telcel): https://www.telcel.com/, Utilities, AngularJS v1.8.2, last verified 2026-12-01
+- [Solar City](https://www.madewithangular.com/sites/solar-city): https://login.solarcity.com/account/SignIn, Utilities, AngularJS v1.2.13, last verified 2026-12-01
+- [Ryanair](https://www.madewithangular.com/sites/ryanair): https://www.ryanair.com/gb/en/, Travel, Angular v21.2.22, last verified 2026-12-01
+- [IBM X-Force Exchange](https://www.madewithangular.com/sites/ibm-x-force-exchange): https://exchange.xforce.ibmcloud.com/, Business, AngularJS v1.8.0, last verified 2026-12-01
+- [JetBlue](https://www.madewithangular.com/sites/jetblue): https://www.jetblue.com/, Travel, Angular v21.2.25, last verified 2026-12-01
+- [Getty Images](https://www.madewithangular.com/sites/getty-images): http://www.gettyimages.com/, Photo & Video, AngularJS v1.4.14, last verified 2026-11-01
+- [iStock](https://www.madewithangular.com/sites/istock): http://www.istockphoto.com, Photo & Video, AngularJS v1.4.14, last verified 2026-11-01
