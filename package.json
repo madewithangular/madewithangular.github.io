@@ -3,10 +3,15 @@
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
+    "prestart": "node bot/generate.js",
     "start": "ng serve",
+    "prebuild": "node bot/generate.js",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
-    "test": "ng test"
+    "test": "ng test",
+    "sites:check": "node bot/check.js",
+    "sites:add": "node bot/check.js add",
+    "sites:remove": "node bot/check.js remove"
   },
   "private": true,
   "dependencies": {

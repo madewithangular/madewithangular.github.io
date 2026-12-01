@@ -1,0 +1,79 @@
+# Keeps the site list current with no manual steps.
+#
+# Monthly (and on demand from the Actions tab): checks every site in sites.json, removes ones no longer
+# made with Angular, updates versions/dates/changelog and the derived files, commits, and opens an issue
+# with the report. The push to main triggers the normal Netlify deploy.
+#
+# On any push that edits sites.json: regenerates the derived files (slugs, routes.txt, sitemap.xml,
+# llms.txt, index.html JSON-LD) and commits them.
+
+name: Sites
+
+on:
+  schedule:
+    - cron: '0 16 1 * *' # 16:00 UTC on the 1st of each month
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [sites.json]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: sites
+  cancel-in-progress: false
+
+jobs:
+  sites:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      FULL_CHECK: ${{ github.event_name != 'push' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+          cache-dependency-path: bot/package-lock.json
+
+      - name: Install checker
+        if: env.FULL_CHECK == 'true'
+        working-directory: bot
+        run: |
+          npm ci
+          npx puppeteer browsers install chrome
+
+      - name: Check every site
+        if: env.FULL_CHECK == 'true'
+        run: node bot/check.js --report "$RUNNER_TEMP/report.md"
+
+      - name: Regenerate site files
+        run: node bot/generate.js
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A sites.json changelog.json routes.txt src/index.html src/sitemap.xml src/llms.txt src/assets/img
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git commit -m "${{ env.FULL_CHECK == 'true' && 'Check all sites.' || 'Regenerate site files.' }}"
+            git push
+          fi
+
+      - name: Report
+        if: env.FULL_CHECK == 'true' && always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          REPORT="$RUNNER_TEMP/report.md"
+          if [ ! -f "$REPORT" ]; then
+            printf '## Site check failed\n\nThe check did not finish. See the run log: %s\n' "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" > "$REPORT"
+          fi
+          cat "$REPORT" >> "$GITHUB_STEP_SUMMARY"
+          gh issue create --title "Site check $(date -u +%Y-%m-%d)" --body-file "$REPORT"

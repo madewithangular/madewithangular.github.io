@@ -1,0 +1,8 @@
+{
+  "name": "made-with-angular-bot",
+  "private": true,
+  "description": "Monthly check that every listed site is still made with Angular. Runs in .github/workflows/sites.yml.",
+  "dependencies": {
+    "puppeteer": "^25.19.0"
+  }
+}
