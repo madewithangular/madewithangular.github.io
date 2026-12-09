@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 
 
@@ -13,6 +13,7 @@ import { sites } from '../sites';
   AdComponent
   ],
   templateUrl: './site-list.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './site-list.component.css'
 })
 export class SiteListComponent {

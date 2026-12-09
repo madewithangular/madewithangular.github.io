@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, ChangeDetectionStrategy } from '@angular/core';
 import { Title } from '@angular/platform-browser';
 import { HeaderComponent } from '../header/header.component';
 import { FooterComponent } from '../footer/footer.component';
@@ -17,6 +17,7 @@ const LIST_TITLE = 'Websites Built with Angular: Real-World Examples | Made with
     FooterComponent,
   ],
   templateUrl: './sites.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './sites.component.css'
 })
 export class SitesComponent {

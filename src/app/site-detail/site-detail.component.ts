@@ -1,4 +1,4 @@
-import { Component, DestroyRef, inject } from '@angular/core';
+import { Component, DestroyRef, inject, ChangeDetectionStrategy } from '@angular/core';
 import { DatePipe, DOCUMENT } from '@angular/common';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { Meta, Title } from '@angular/platform-browser';
@@ -14,6 +14,7 @@ const SITE_PAGE = 'https://www.madewithangular.com/sites';
 @Component({
   selector: 'app-site-detail',
   imports: [DatePipe, RouterLink, HeaderComponent, FooterComponent],
+  changeDetection: ChangeDetectionStrategy.Eager,
   templateUrl: './site-detail.component.html',
 })
 export class SiteDetailComponent {
