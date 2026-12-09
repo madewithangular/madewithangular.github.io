@@ -1,9 +1,10 @@
-import { Component, Renderer2, ElementRef, OnInit } from '@angular/core';
+import { Component, Renderer2, ElementRef, OnInit, ChangeDetectionStrategy } from '@angular/core';
 
 @Component({
   selector: 'app-ad',
   imports: [],
   templateUrl: './ad.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './ad.component.css'
 })
 export class AdComponent {

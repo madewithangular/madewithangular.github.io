@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { DatePipe } from '@angular/common';
 import changelogData from '../../../changelog.json';
 import { sites } from '../sites';
@@ -19,6 +19,7 @@ const NOTABLE = [
   selector: 'app-sites-hero',
   imports: [DatePipe],
   templateUrl: './sites-hero.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './sites-hero.component.css'
 })
 export class SitesHeroComponent {

@@ -15,32 +15,27 @@
   },
   "private": true,
   "dependencies": {
-    "@angular/common": "^21.2.26",
-    "@angular/compiler": "^21.2.26",
-    "@angular/core": "^21.2.26",
-    "@angular/platform-browser": "^21.2.26",
-    "@angular/platform-server": "^21.2.26",
-    "@angular/router": "^21.2.26",
-    "@angular/ssr": "^21.2.29",
+    "@angular/common": "^22.3.2",
+    "@angular/compiler": "^22.3.2",
+    "@angular/core": "^22.3.2",
+    "@angular/platform-browser": "^22.3.2",
+    "@angular/platform-server": "^22.3.2",
+    "@angular/router": "^22.3.2",
+    "@angular/ssr": "^22.3.1",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0",
-    "zone.js": "~0.15.1"
+    "zone.js": "~0.16.3"
   },
   "devDependencies": {
-    "@angular/build": "^21.2.29",
-    "@angular/cli": "^21.2.29",
-    "@angular/compiler-cli": "^21.2.26",
-    "@types/node": "^22.0.0",
-    "autoprefixer": "^10.4.17",
-    "jsdom": "^29.1.1",
-    "postcss": "^8.4.35",
+    "@angular/build": "^22.3.1",
+    "@angular/cli": "^22.3.1",
+    "@angular/compiler-cli": "^22.3.2",
+    "@types/node": "^26.6.11",
+    "autoprefixer": "^10.7.1",
+    "jsdom": "^31.0.1",
+    "postcss": "^8.5.34",
     "tailwindcss": "^3.4.1",
-    "typescript": "~5.9.3",
-    "vitest": "^4.1.12"
-  },
-  "overrides": {
-    "glob": "^14.0.3",
-    "minimatch": "^11.0.4",
-    "vite": "^7.3.7"
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.2"
   }
 }

@@ -1,4 +1,4 @@
-import { Component, Input } from '@angular/core';
+import { Component, Input, ChangeDetectionStrategy } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { angularLabel } from '../sites';
 
@@ -6,6 +6,7 @@ import { angularLabel } from '../sites';
   selector: 'app-site',
   imports: [RouterLink],
   templateUrl: './site.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './site.component.css'
 })
 export class SiteComponent {
